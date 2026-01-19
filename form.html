@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write to Santa</title>
+    <link rel="stylesheet" href="css/form.css">
+    <script src="js/form.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="back-row">
+            <a class="back-button" href="index.html" aria-label="Back to home">←</a>
+        </div>
+
+        <div class="form-wrapper">
+            <h1>Letter to Santa</h1>
+
+            <div class="section-nav">
+                <button type="button" class="section-btn active" data-section="about">About me</button>
+                <button type="button" class="section-btn" data-section="wishlist">My wishlist</button>
+            </div>
+
+            <form id="santaForm" novalidate>
+                <fieldset class="form-section active" id="about-section">
+                    <div class="form-group">
+                        <label for="name">Your name:</label>
+                        <input type="text" id="name" name="name">
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Your age:</label>
+                        <input type="number" id="age" name="age">
+                        <span class="error-message" id="age-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">Your city or magical land:</label>
+                        <input type="text" id="city" name="city">
+                        <span class="error-message" id="city-error"></span>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-section" id="wishlist-section">
+                    <div class="form-group">
+                        <label>Choose the presents you'd like:</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="present" value="LEGO set">
+                                LEGO set
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="present" value="Doll">
+                                Doll
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="present" value="Toy car">
+                                Toy car
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">Send to Santa</button>
+                    <button type="reset" class="btn btn-reset">Start over</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="letter" class="hidden">
+            <h2>Your Letter to Santa</h2>
+            <div id="letter-content"></div>
+        </div>
+    </div>
+</body>
+</html>
